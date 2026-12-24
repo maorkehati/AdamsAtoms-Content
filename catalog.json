@@ -1,0 +1,711 @@
+{
+ "schemaVersion": 1,
+ "revision": 1,
+ "updatedAt": "2026-12-24T07:40:17.173Z",
+ "groups": [
+  {
+   "id": "existing",
+   "label": "Science",
+   "accent": "blue"
+  },
+  {
+   "id": "history",
+   "label": "History",
+   "accent": "amber"
+  }
+ ],
+ "domains": [
+  {
+   "title": "Web Development",
+   "subtitle": "Build modern web applications",
+   "description": "Learn HTML structure, CSS styling, JavaScript basics, DOM manipulation, and asynchronous programming.",
+   "language": "en",
+   "subject": "Programming",
+   "difficulty": "beginner",
+   "audience": "Anyone starting to build for the web",
+   "id": "web-development",
+   "group": "existing",
+   "status": "available",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 1,
+    "chapters": 1,
+    "topics": 5,
+    "lessons": 17,
+    "questions": 87,
+    "encounters": 21,
+    "images": 0
+   },
+   "galaxy": "g1:web-development-4;family=grand-design;include=nurseries;exclude=companion+edge-on+active-core;hue=232;age=0.3",
+   "galaxies": [
+    {
+     "id": "web-development_main",
+     "name": "Web Development",
+     "systems": [
+      {
+       "id": "frontend-fundamentals",
+       "planets": 5
+      }
+     ]
+    }
+   ],
+   "highlights": [
+    {
+     "id": "frontend-fundamentals",
+     "title": "Frontend Fundamentals",
+     "subtitle": "Master the core technologies of web development",
+     "sun": "s1:tptc2yxthz90;rarity=uncommon"
+    }
+   ],
+   "releases": [
+    {
+     "contentSchema": 1,
+     "minEngine": 1,
+     "features": [
+      "encounter:axis",
+      "encounter:match",
+      "encounter:multi",
+      "encounter:order",
+      "question:classify",
+      "question:match",
+      "question:multi",
+      "question:order",
+      "question:single"
+     ],
+     "version": "1.0.0",
+     "publishedAt": "2026-12-24",
+     "notes": "First downloadable edition.",
+     "bytes": 38546,
+     "installedBytes": 129104,
+     "sha256": "046157f66a4673500cd5812c5b6e66c56576d716affad0ad24e0e4a5e0b05b3d",
+     "sources": [
+      {
+       "url": "https://github.com/maorkehati/AdamsAtoms-Content/releases/download/web-development-v1.0.0/web-development-1.0.0.zip",
+       "browser": false
+      },
+      {
+       "url": "https://raw.githubusercontent.com/maorkehati/AdamsAtoms-Content/web-development-v1.0.0/packages/web-development/web-development-1.0.0.zip",
+       "browser": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Test",
+   "subtitle": "Test domain with 3 galaxies — Foundations, Core Systems, Advanced",
+   "description": "Explore 21 solar systems, from Basic Programming to Fault Tolerance.",
+   "language": "en",
+   "subject": "Demonstration",
+   "difficulty": "beginner",
+   "audience": "Players trying out the game",
+   "id": "test",
+   "group": "existing",
+   "status": "available",
+   "access": "open",
+   "counts": {
+    "galaxies": 3,
+    "chapters": 21,
+    "topics": 49,
+    "lessons": 192,
+    "questions": 197,
+    "encounters": 0,
+    "images": 10
+   },
+   "galaxy": "g1:test-1;family=barred;include=nurseries;exclude=outer-ring+inner-ring;hue=284;age=0.4",
+   "galaxies": [
+    {
+     "id": "test_g1_foundations",
+     "name": "Foundations",
+     "systems": [
+      {
+       "id": "test_c1_01",
+       "planets": 2
+      },
+      {
+       "id": "test_c1_02",
+       "planets": 3
+      },
+      {
+       "id": "test_c1_03",
+       "planets": 2
+      },
+      {
+       "id": "test_c1_04",
+       "planets": 2
+      },
+      {
+       "id": "test_c1_05",
+       "planets": 3
+      },
+      {
+       "id": "test_c1_06",
+       "planets": 2
+      },
+      {
+       "id": "test_c1_07",
+       "planets": 2
+      },
+      {
+       "id": "test_c1_08",
+       "planets": 3
+      }
+     ]
+    },
+    {
+     "id": "test_g2_core_systems",
+     "name": "Core Systems",
+     "systems": [
+      {
+       "id": "test_c2_01",
+       "planets": 3
+      },
+      {
+       "id": "test_c2_02",
+       "planets": 2
+      },
+      {
+       "id": "test_c2_03",
+       "planets": 2
+      },
+      {
+       "id": "test_c2_04",
+       "planets": 3
+      },
+      {
+       "id": "test_c2_05",
+       "planets": 2
+      },
+      {
+       "id": "test_c2_06",
+       "planets": 2
+      }
+     ]
+    },
+    {
+     "id": "test_g3_advanced",
+     "name": "Advanced",
+     "systems": [
+      {
+       "id": "test_c3_01",
+       "planets": 2
+      },
+      {
+       "id": "test_c3_02",
+       "planets": 3
+      },
+      {
+       "id": "test_c3_03",
+       "planets": 2
+      },
+      {
+       "id": "test_c3_04",
+       "planets": 2
+      },
+      {
+       "id": "test_c3_05",
+       "planets": 3
+      },
+      {
+       "id": "test_c3_06",
+       "planets": 2
+      },
+      {
+       "id": "test_c3_07",
+       "planets": 2
+      }
+     ]
+    }
+   ],
+   "highlights": [
+    {
+     "id": "test_c1_01",
+     "title": "Basic Programming",
+     "subtitle": "Variables, control flow, and functions",
+     "sun": "s1:syxeiayfeuhl;rarity=rare"
+    },
+    {
+     "id": "test_c2_01",
+     "title": "Concurrency",
+     "subtitle": "Threads, locks, and race conditions",
+     "sun": "s1:1efbehllnb5v5;rarity=rare"
+    },
+    {
+     "id": "test_c3_01",
+     "title": "CAP & Consensus",
+     "subtitle": "Consistency and availability tradeoffs",
+     "sun": "s1:102uih41ooqks1;rarity=uncommon"
+    }
+   ],
+   "releases": [
+    {
+     "contentSchema": 1,
+     "minEngine": 1,
+     "features": [
+      "question:single",
+      "theory:bullets",
+      "theory:callout",
+      "theory:definition",
+      "theory:example",
+      "theory:heading",
+      "theory:image",
+      "theory:numbered",
+      "theory:paragraph"
+     ],
+     "version": "1.0.0",
+     "publishedAt": "2026-12-24",
+     "notes": "First downloadable edition.",
+     "bytes": 116146,
+     "installedBytes": 389587,
+     "sha256": "2ece4de311db12595c705e84883120b590d12e8d0dedf154e866d53e59ef01e5",
+     "sources": [
+      {
+       "url": "https://github.com/maorkehati/AdamsAtoms-Content/releases/download/test-v1.0.0/test-1.0.0.zip",
+       "browser": false
+      },
+      {
+       "url": "https://raw.githubusercontent.com/maorkehati/AdamsAtoms-Content/test-v1.0.0/packages/test/test-1.0.0.zip",
+       "browser": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Astrobiology",
+   "subtitle": "Life in the universe: habitability, biosignatures, and missions",
+   "description": "Explore how sunlight, air and motion shape a planet’s climate.",
+   "language": "en",
+   "subject": "Life science",
+   "difficulty": "beginner",
+   "audience": "Curious beginners",
+   "id": "astrobiology",
+   "group": "existing",
+   "status": "available",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 1,
+    "chapters": 1,
+    "topics": 1,
+    "lessons": 1,
+    "questions": 5,
+    "encounters": 4,
+    "images": 0
+   },
+   "galaxy": "g1:astrobiology-2;family=multi-arm;include=nurseries;exclude=companion+warp;hue=178;age=0.15",
+   "galaxies": [
+    {
+     "id": "astrobiology_main",
+     "name": "Astrobiology",
+     "systems": [
+      {
+       "id": "astrobiology-intro",
+       "planets": 1
+      }
+     ]
+    }
+   ],
+   "highlights": [
+    {
+     "id": "astrobiology-intro",
+     "title": "Introduction to Astrobiology",
+     "subtitle": "Exploring life beyond Earth",
+     "sun": "s1:grh8gqafaezw;rarity=rare"
+    }
+   ],
+   "releases": [
+    {
+     "contentSchema": 1,
+     "minEngine": 1,
+     "features": [
+      "encounter:axis",
+      "encounter:match",
+      "encounter:multi",
+      "encounter:order",
+      "question:classify",
+      "question:match",
+      "question:multi",
+      "question:order",
+      "question:single"
+     ],
+     "version": "1.0.0",
+     "publishedAt": "2026-12-24",
+     "notes": "First downloadable edition.",
+     "bytes": 5305,
+     "installedBytes": 8988,
+     "sha256": "f99ada1fa3626b96d820843b470d01f2d3af0bfc3ae441ab5d429ce4dfd28536",
+     "sources": [
+      {
+       "url": "https://github.com/maorkehati/AdamsAtoms-Content/releases/download/astrobiology-v1.0.0/astrobiology-1.0.0.zip",
+       "browser": false
+      },
+      {
+       "url": "https://raw.githubusercontent.com/maorkehati/AdamsAtoms-Content/astrobiology-v1.0.0/packages/astrobiology/astrobiology-1.0.0.zip",
+       "browser": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Quantum Materials",
+   "subtitle": "Exploring quantum phenomena in materials science",
+   "description": "Learn about materials with zero electrical resistance.",
+   "language": "en",
+   "subject": "Physics",
+   "difficulty": "intermediate",
+   "audience": "Curious beginners with some physics",
+   "id": "quantum-materials",
+   "group": "existing",
+   "status": "available",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 1,
+    "chapters": 1,
+    "topics": 1,
+    "lessons": 1,
+    "questions": 1,
+    "encounters": 0,
+    "images": 0
+   },
+   "galaxy": "g1:quantum-materials-4;family=ring;include=nurseries;exclude=companion;hue=350;age=0.4",
+   "galaxies": [
+    {
+     "id": "quantum-materials_main",
+     "name": "Quantum Materials",
+     "systems": [
+      {
+       "id": "quantum-basics",
+       "planets": 1
+      }
+     ]
+    }
+   ],
+   "highlights": [
+    {
+     "id": "quantum-basics",
+     "title": "Quantum Materials Basics",
+     "subtitle": "Introduction to quantum materials",
+     "sun": "s1:1tvohim1dhatsk;rarity=uncommon"
+    }
+   ],
+   "releases": [
+    {
+     "contentSchema": 1,
+     "minEngine": 1,
+     "features": [
+      "question:single"
+     ],
+     "version": "1.0.0",
+     "publishedAt": "2026-12-24",
+     "notes": "First downloadable edition.",
+     "bytes": 2102,
+     "installedBytes": 2288,
+     "sha256": "186f1ca0ce683f8242c1936535267adf58869b58c9d8c43f8f69143a25fa5d0e",
+     "sources": [
+      {
+       "url": "https://github.com/maorkehati/AdamsAtoms-Content/releases/download/quantum-materials-v1.0.0/quantum-materials-1.0.0.zip",
+       "browser": false
+      },
+      {
+       "url": "https://raw.githubusercontent.com/maorkehati/AdamsAtoms-Content/quantum-materials-v1.0.0/packages/quantum-materials/quantum-materials-1.0.0.zip",
+       "browser": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Systems Biology",
+   "subtitle": "Understanding biological systems through computational approaches",
+   "description": "Learn about protein-protein interaction networks and metabolic pathways.",
+   "language": "en",
+   "subject": "Life science",
+   "difficulty": "intermediate",
+   "audience": "Curious beginners with some biology",
+   "id": "systems-biology",
+   "group": "existing",
+   "status": "available",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 1,
+    "chapters": 1,
+    "topics": 1,
+    "lessons": 1,
+    "questions": 1,
+    "encounters": 0,
+    "images": 0
+   },
+   "galaxy": "g1:systems-biology-6;family=wound;exclude=edge-on+outer-ring+warp;hue=56;age=0.75",
+   "galaxies": [
+    {
+     "id": "systems-biology_main",
+     "name": "Systems Biology",
+     "systems": [
+      {
+       "id": "systems-intro",
+       "planets": 1
+      }
+     ]
+    }
+   ],
+   "highlights": [
+    {
+     "id": "systems-intro",
+     "title": "Introduction to Systems Biology",
+     "subtitle": "Computational approaches to biology",
+     "sun": "s1:egzxq412rmar6;rarity=uncommon"
+    }
+   ],
+   "releases": [
+    {
+     "contentSchema": 1,
+     "minEngine": 1,
+     "features": [
+      "question:single"
+     ],
+     "version": "1.0.0",
+     "publishedAt": "2026-12-24",
+     "notes": "First downloadable edition.",
+     "bytes": 2148,
+     "installedBytes": 2281,
+     "sha256": "d5d2fe4dbe8f3f8efc8998614a858875ae74232ba969efca942919b08bad75e0",
+     "sources": [
+      {
+       "url": "https://github.com/maorkehati/AdamsAtoms-Content/releases/download/systems-biology-v1.0.0/systems-biology-1.0.0.zip",
+       "browser": false
+      },
+      {
+       "url": "https://raw.githubusercontent.com/maorkehati/AdamsAtoms-Content/systems-biology-v1.0.0/packages/systems-biology/systems-biology-1.0.0.zip",
+       "browser": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Computational Chemistry",
+   "subtitle": "Using computational methods to study chemical systems",
+   "description": "Learn about computational methods for studying molecular structures.",
+   "language": "en",
+   "subject": "Chemistry",
+   "difficulty": "intermediate",
+   "audience": "Curious beginners with some chemistry",
+   "id": "computational-chemistry",
+   "group": "existing",
+   "status": "available",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 1,
+    "chapters": 1,
+    "topics": 1,
+    "lessons": 1,
+    "questions": 1,
+    "encounters": 0,
+    "images": 0
+   },
+   "galaxy": "g1:computational-chemistry-0;family=lenticular;include=dust-band;exclude=edge-on;hue=306;tilt=71",
+   "galaxies": [
+    {
+     "id": "computational-chemistry_main",
+     "name": "Computational Chemistry",
+     "systems": [
+      {
+       "id": "comp-chem-intro",
+       "planets": 1
+      }
+     ]
+    }
+   ],
+   "highlights": [
+    {
+     "id": "comp-chem-intro",
+     "title": "Introduction to Computational Chemistry",
+     "subtitle": "Computer simulations in chemistry",
+     "sun": "s1:111c1do1g4xil2;rarity=common"
+    }
+   ],
+   "releases": [
+    {
+     "contentSchema": 1,
+     "minEngine": 1,
+     "features": [
+      "question:single"
+     ],
+     "version": "1.0.0",
+     "publishedAt": "2026-12-24",
+     "notes": "First downloadable edition.",
+     "bytes": 2139,
+     "installedBytes": 2322,
+     "sha256": "44ed4ed477cd4b7b699e13f3e239d6310b7b9e720f03412b1a520237e43ff900",
+     "sources": [
+      {
+       "url": "https://github.com/maorkehati/AdamsAtoms-Content/releases/download/computational-chemistry-v1.0.0/computational-chemistry-1.0.0.zip",
+       "browser": false
+      },
+      {
+       "url": "https://raw.githubusercontent.com/maorkehati/AdamsAtoms-Content/computational-chemistry-v1.0.0/packages/computational-chemistry/computational-chemistry-1.0.0.zip",
+       "browser": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "title": "The Roman Empire",
+   "subtitle": "Coming soon",
+   "description": "This galaxy is still being charted. It will open in a future update.",
+   "language": "en",
+   "subject": "History",
+   "difficulty": "",
+   "audience": "",
+   "id": "roman-empire",
+   "group": "history",
+   "status": "announced",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 0,
+    "chapters": 0,
+    "topics": 0,
+    "lessons": 0,
+    "questions": 0,
+    "encounters": 0,
+    "images": 0
+   },
+   "galaxy": "g1:roman-empire-4;family=grand-design;include=companion;hue=250;age=0.45",
+   "galaxies": [],
+   "highlights": [],
+   "releases": []
+  },
+  {
+   "title": "Ancient Egypt",
+   "subtitle": "Coming soon",
+   "description": "This galaxy is still being charted. It will open in a future update.",
+   "language": "en",
+   "subject": "History",
+   "difficulty": "",
+   "audience": "",
+   "id": "ancient-egypt",
+   "group": "history",
+   "status": "announced",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 0,
+    "chapters": 0,
+    "topics": 0,
+    "lessons": 0,
+    "questions": 0,
+    "encounters": 0,
+    "images": 0
+   },
+   "galaxy": "g1:ancient-egypt-1;family=elliptical;include=dust-band+globulars;hue=84;age=0.95",
+   "galaxies": [],
+   "highlights": [],
+   "releases": []
+  },
+  {
+   "title": "Medieval Europe",
+   "subtitle": "Coming soon",
+   "description": "This galaxy is still being charted. It will open in a future update.",
+   "language": "en",
+   "subject": "History",
+   "difficulty": "",
+   "audience": "",
+   "id": "medieval-europe",
+   "group": "history",
+   "status": "announced",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 0,
+    "chapters": 0,
+    "topics": 0,
+    "lessons": 0,
+    "questions": 0,
+    "encounters": 0,
+    "images": 0
+   },
+   "galaxy": "g1:medieval-europe-3;family=wound;exclude=edge-on;hue=190;age=0.6",
+   "galaxies": [],
+   "highlights": [],
+   "releases": []
+  },
+  {
+   "title": "The Renaissance",
+   "subtitle": "Coming soon",
+   "description": "This galaxy is still being charted. It will open in a future update.",
+   "language": "en",
+   "subject": "History",
+   "difficulty": "",
+   "audience": "",
+   "id": "renaissance",
+   "group": "history",
+   "status": "announced",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 0,
+    "chapters": 0,
+    "topics": 0,
+    "lessons": 0,
+    "questions": 0,
+    "encounters": 0,
+    "images": 0
+   },
+   "galaxy": "g1:renaissance-3;family=multi-arm;include=nurseries;exclude=companion;hue=346;age=0.3",
+   "galaxies": [],
+   "highlights": [],
+   "releases": []
+  },
+  {
+   "title": "The Industrial Revolution",
+   "subtitle": "Coming soon",
+   "description": "This galaxy is still being charted. It will open in a future update.",
+   "language": "en",
+   "subject": "History",
+   "difficulty": "",
+   "audience": "",
+   "id": "industrial-revolution",
+   "group": "history",
+   "status": "announced",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 0,
+    "chapters": 0,
+    "topics": 0,
+    "lessons": 0,
+    "questions": 0,
+    "encounters": 0,
+    "images": 0
+   },
+   "galaxy": "g1:industrial-revolution-2;family=barred;exclude=nurseries;hue=54;age=0.7",
+   "galaxies": [],
+   "highlights": [],
+   "releases": []
+  },
+  {
+   "title": "World War II",
+   "subtitle": "Coming soon",
+   "description": "This galaxy is still being charted. It will open in a future update.",
+   "language": "en",
+   "subject": "History",
+   "difficulty": "",
+   "audience": "",
+   "id": "world-war-ii",
+   "group": "history",
+   "status": "announced",
+   "access": "sealed",
+   "counts": {
+    "galaxies": 0,
+    "chapters": 0,
+    "topics": 0,
+    "lessons": 0,
+    "questions": 0,
+    "encounters": 0,
+    "images": 0
+   },
+   "galaxy": "g1:world-war-ii-4;family=flocculent;exclude=nurseries;hue=304;tilt=62",
+   "galaxies": [],
+   "highlights": [],
+   "releases": []
+  }
+ ]
+}
